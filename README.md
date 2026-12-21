@@ -1,5 +1,7 @@
 # Newbee 苹果ID小铺
 
+> 最近更新：2026-12-21。主站已切回 nbid666.com，gg.tangping.icu 会跳转到这里。
+
 **nbid666.com** — 各区 Apple ID 老号、小火箭成品号、TG 账号、腾讯云前置账号，自动发货。
 
 - 主站：[nbid666.com](https://nbid666.com)
